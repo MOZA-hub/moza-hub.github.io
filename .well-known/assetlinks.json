@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.moza.hisn",
+    "sha256_cert_fingerprints": ["F5:23:19:16:B2:EF:E6:B0:E6:54:91:6F:F2:1E:55:2B:10:85:D7:EF:E2:8E:A5:68:BF:3B:B8:FD:FC:71:1B:88"]
+  }
+}]
